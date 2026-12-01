@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0-dev.11",
-  "versionCode": 14,
+  "version": "3.0.0-dev.12",
+  "versionCode": 15,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Licencias (15 días de prueba, por RUC y teléfono), multiempresa, importar recibidos XML/fotos sin repetidos, KuDE por WhatsApp, alertas, Creador y diagnóstico. Feriados Ley 7544/2025, retenciones IVA y IVA servicios personales. Estimaciones: verificar con DNIT/contador."
+  "notas": "Recibos de cobro internos (sin validez fiscal, no son documentos SIFEN): numeración por empresa, monto en letras, préstamos con capital/interés/saldo, firma, PDF A4, WhatsApp y anulación. Arreglo: «Nuevo documento» ya no se cierra sin ítems."
 }
