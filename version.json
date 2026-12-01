@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0-dev.12",
-  "versionCode": 15,
+  "version": "3.0.0-dev.13",
+  "versionCode": 16,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Recibos de cobro internos (sin validez fiscal, no son documentos SIFEN): numeración por empresa, monto en letras, préstamos con capital/interés/saldo, firma, PDF A4, WhatsApp y anulación. Arreglo: «Nuevo documento» ya no se cierra sin ítems."
+  "notas": "Nueva sección Cobranzas (estilo CobraStats, todo en el teléfono): clientes, préstamos con vencimientos, cartera vencida por tramos e interés por mora configurable, recordatorios por WhatsApp con plantillas, caja diaria y gastos, reportes en PDF, simulador, documentos y garantías, importador desde CobraStats y copia de seguridad cifrada."
 }

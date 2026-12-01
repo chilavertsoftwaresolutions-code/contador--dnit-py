@@ -8,7 +8,13 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/releases).
 
-Versión actual: 3.0.0-dev.12 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.13 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.13
+
+- **Cobranzas** (estilo CobraStats, 100 % en el teléfono): clientes con búsqueda e historial, préstamos ligados a clientes con plan de cuotas y vencimientos, cobros con recibo interno, cartera vencida por tramos (1-7, 8-30, 31-60, más de 60 días) e **interés por mora** configurable, recordatorios por **WhatsApp** con plantillas editables, caja diaria, gastos, reportes en PDF, simulador con tabla de amortización, escenarios, refinanciación, documentos, firmas presenciales, garantías y bitácora.
+- **Importar desde CobraStats**: clientes, préstamos, cobros/recibos históricos, pagarés, documentos, recordatorios y plantillas (CSV, JSON o .zip), sin duplicados.
+- **Copia de seguridad cifrada** de toda la app (AES-256-GCM con contraseña), restaurable.
 
 ## Novedades de 3.0.0-dev.12
 
