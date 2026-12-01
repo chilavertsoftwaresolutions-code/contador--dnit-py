@@ -1,6 +1,6 @@
 # Contador DNIT PY
 
-App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR de facturas electrónicas, arma los libros de compras y ventas, proyecta el IVA y ahora prepara la **facturación electrónica SIFEN en modo prueba**.
+App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR de facturas electrónicas, arma los libros de compras y ventas, proyecta el IVA prepara la **facturación electrónica SIFEN en modo prueba** y ahora suma **impuestos y contabilidad** (IVA, IRE, IRP, libro diario y balance).
 
 ## Descargar
 
@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/releases).
 
-Versión actual: 3.0.0-dev.9 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.10 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.10
+
+- **Probar sin RUC**: «Cargar datos de ejemplo» completa un emisor ficticio, un certificado de prueba, un cliente y dos productos; «Emitir factura de prueba» firma una factura y abre su KuDE (3 toques). Un botón borra los datos de ejemplo y abre el asistente para tus datos reales; los documentos de prueba quedan marcados PRUEBA.
+- **Errores claros**: si falta un dato del emisor, la app dice cuál y te lleva a ese campo.
+- **Asistente «Cargar mis datos reales»**: RUC y DV, razón social, actividades, dirección, timbrado, establecimiento y punto, CSC, certificado, ambiente y habilitación, con resumen de lo que falta.
+- **Impuestos y contabilidad**: perfil y sugerencia de régimen; liquidaciones estimadas de IVA, IRE General, IRE SIMPLE, RESIMPLE e IRP; libro diario, mayor, balance de sumas y saldos, estado de resultados y cierre de ejercicio (PDF, Excel, CSV); calendario de vencimientos según tu RUC. Son estimaciones: verificá con la DNIT y tu contador.
 
 ## Novedades de 3.0.0-dev.9
 

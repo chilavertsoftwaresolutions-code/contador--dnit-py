@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0-dev.9",
-  "versionCode": 12,
+  "version": "3.0.0-dev.10",
+  "versionCode": 13,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Facturación electrónica SIFEN en modo prueba: factura, NC, ND y autofactura con firma, CDC, QR y KuDE (A4 y 80 mm); emisor, timbrado, CSC y certificado .p12; catálogos de clientes y productos. Sin envío a la DNIT: la app muestra lo que falta para habilitarlo."
+  "notas": "Factura de prueba sin RUC en 3 toques (datos de ejemplo), errores por campo y asistente para cargar los datos reales. Nuevo: Impuestos y contabilidad (IVA, IRE General/SIMPLE/RESIMPLE, IRP), libro diario, mayor, balance, resultados, cierre y vencimientos por RUC. Estimaciones: verificar con DNIT/contador."
 }
