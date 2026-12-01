@@ -8,7 +8,15 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/releases).
 
-Versión actual: 3.0.0-dev.10 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.11 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.11
+
+- **Licencias**: 15 días de prueba gratis; después, una licencia por empresa (RUC + DV) atada al teléfono. Se activa sin Internet pegando el código en Ajustes → Licencia; «Liberar licencia» para pasarla a otro teléfono.
+- **Varias empresas** en el mismo teléfono, cada una con sus datos separados.
+- **Importar comprobantes recibidos**: XML de SIFEN y fotos/QR del KuDE en lote, sin repetidos y con control de montos absurdos.
+- **KuDE por WhatsApp**, **alertas** de vencimientos, topes y timbrado, **Creador** y diagnóstico sin datos personales.
+- Vencimientos corridos por **feriados (Ley 7544/2025)**, **retenciones de IVA** (Dto. 3107/2019) e IVA de servicios personales (Dto. 8175/2022). Son estimaciones: verificá con la DNIT y tu contador.
 
 ## Novedades de 3.0.0-dev.10
 

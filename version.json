@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0-dev.10",
-  "versionCode": 13,
+  "version": "3.0.0-dev.11",
+  "versionCode": 14,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Factura de prueba sin RUC en 3 toques (datos de ejemplo), errores por campo y asistente para cargar los datos reales. Nuevo: Impuestos y contabilidad (IVA, IRE General/SIMPLE/RESIMPLE, IRP), libro diario, mayor, balance, resultados, cierre y vencimientos por RUC. Estimaciones: verificar con DNIT/contador."
+  "notas": "Licencias (15 días de prueba, por RUC y teléfono), multiempresa, importar recibidos XML/fotos sin repetidos, KuDE por WhatsApp, alertas, Creador y diagnóstico. Feriados Ley 7544/2025, retenciones IVA y IVA servicios personales. Estimaciones: verificar con DNIT/contador."
 }
