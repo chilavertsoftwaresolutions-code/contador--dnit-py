@@ -8,7 +8,12 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/releases).
 
-Versión actual: 3.0.0-dev.14 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.15 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.15
+
+- **Minimercado / Kiosco** (micro app nueva, 100 % en el teléfono): productos con **código de barras por cámara**, IVA 10 % / 5 % / exento y stock con alertas de stock bajo; **venta rápida (POS)** con cobro en efectivo (con vuelto), transferencia, tarjeta o QR y **ticket en PDF** por WhatsApp; compras a proveedores; **caja** con apertura, arqueo y reporte del día; más vendidos y margen. Cada venta y compra entra sola al **libro IVA** (factura electrónica en modo prueba, sin envío a la DNIT).
+- Arreglado: error «database_closed» tras un rato de uso (la tarea en segundo plano cerraba la base).
 
 ## Novedades de 3.0.0-dev.14
 

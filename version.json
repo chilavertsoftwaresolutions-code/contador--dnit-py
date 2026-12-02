@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0-dev.14",
-  "versionCode": 17,
+  "version": "3.0.0-dev.15",
+  "versionCode": 18,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Pagarés visibles y automáticos (Art. 1535 C.C.) con firma en pantalla, recibo al instante y PDF por WhatsApp, fotos de cédula, nuevo diseño y tres micro-apps: Vencimientos con recordatorio por WhatsApp, Cierre de caja diario en PDF y Copia de seguridad automática cifrada en el teléfono."
+  "notas": "Nueva micro app Minimercado / Kiosco: productos con código de barras, venta rápida con ticket en PDF, compras, caja con arqueo y libro IVA automático. Arreglado el error «database_closed» tras un rato de uso."
 }
