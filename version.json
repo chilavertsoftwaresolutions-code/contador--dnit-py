@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0-dev.13",
-  "versionCode": 16,
+  "version": "3.0.0-dev.14",
+  "versionCode": 17,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Nueva sección Cobranzas (estilo CobraStats, todo en el teléfono): clientes, préstamos con vencimientos, cartera vencida por tramos e interés por mora configurable, recordatorios por WhatsApp con plantillas, caja diaria y gastos, reportes en PDF, simulador, documentos y garantías, importador desde CobraStats y copia de seguridad cifrada."
+  "notas": "Pagarés visibles y automáticos (Art. 1535 C.C.) con firma en pantalla, recibo al instante y PDF por WhatsApp, fotos de cédula, nuevo diseño y tres micro-apps: Vencimientos con recordatorio por WhatsApp, Cierre de caja diario en PDF y Copia de seguridad automática cifrada en el teléfono."
 }

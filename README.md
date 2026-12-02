@@ -8,7 +8,13 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/releases).
 
-Versión actual: 3.0.0-dev.13 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.14 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.14
+
+- **Pagarés** visibles en todas partes (lista propia, ficha del cliente, préstamo e historial) con visor de PDF dentro de la app; **pagaré automático** al crear un préstamo con control de los requisitos del Art. 1535 del Código Civil, **firma en pantalla** y registro de firma.
+- **Cobro → recibo al instante** y envío del **PDF por WhatsApp**; fotos de la cédula (frente y dorso); diseño renovado.
+- Tres micro-apps nuevas en Cobranzas: **Vencimientos** (hoy, próximos 7 días y vencidas, con recordatorio por WhatsApp listo para que vos lo envíes), **Cierre de caja** diario (capital, interés, mora, medios de pago y recibos, en PDF para compartir) y **Copia automática** diaria cifrada en el teléfono (últimas 7, exportar y restaurar). Todo local, sin nube.
 
 ## Novedades de 3.0.0-dev.13
 
