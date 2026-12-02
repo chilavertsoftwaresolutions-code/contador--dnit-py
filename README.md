@@ -8,7 +8,12 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/releases).
 
-Versión actual: 3.0.0-dev.15 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.16 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.16
+
+- **Minimercado / Kiosco** ampliado: **ticket en impresora térmica Bluetooth** ESC/POS de 58 u 80 mm (no fiscal, con PDF como alternativa), **lector de código de barras inalámbrico** (Bluetooth/USB en modo teclado), **carga rápida** de productos, **modo caja** a pantalla completa (billetes rápidos, vuelto, pago mixto), **fiado** con los clientes de Cobranzas, **botones rápidos** y **venta por peso**, **precios masivos** por porcentaje, **devoluciones parciales**, aviso de stock bajo y más vendidos por período.
+- Permiso nuevo: «Dispositivos cercanos» (Bluetooth), solo para conectar la impresora ya emparejada.
 
 ## Novedades de 3.0.0-dev.15
 

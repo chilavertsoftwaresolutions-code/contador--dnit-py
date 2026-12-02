@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0-dev.15",
-  "versionCode": 18,
+  "version": "3.0.0-dev.16",
+  "versionCode": 19,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Nueva micro app Minimercado / Kiosco: productos con código de barras, venta rápida con ticket en PDF, compras, caja con arqueo y libro IVA automático. Arreglado el error «database_closed» tras un rato de uso."
+  "notas": "Minimercado: impresora térmica Bluetooth 58/80 mm (ticket no fiscal), lector de código de barras inalámbrico, carga rápida de productos, modo caja con billetes y vuelto, pago mixto, fiado con saldo, botones rápidos y venta por peso, precios masivos, devoluciones parciales y aviso de stock bajo."
 }
