@@ -4,9 +4,9 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 ## Descargar
 
-[Descargar Contador DNIT PY para Android (APK)](https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/raw/main/contador_dnit_py.apk)
+[Descargar Contador DNIT PY para Android (APK)](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk)
 
-También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/releases).
+También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
 Versión actual: 3.0.0-dev.17.1 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
 
