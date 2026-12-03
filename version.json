@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0-dev.16",
-  "versionCode": 19,
+  "version": "3.0.0-dev.17",
+  "versionCode": 20,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Minimercado: impresora térmica Bluetooth 58/80 mm (ticket no fiscal), lector de código de barras inalámbrico, carga rápida de productos, modo caja con billetes y vuelto, pago mixto, fiado con saldo, botones rápidos y venta por peso, precios masivos, devoluciones parciales y aviso de stock bajo."
+  "notas": "Rubros nuevos con tablero propio y datos de ejemplo: Comedor, Ferretería, Farmacia, Peluquería, Taller y Distribuidora. Modo contador con conciliación bancaria, planilla IPS, RG 90 anual y egresos y portal del cliente. Diseño renovado con tableros, buscador global y licencias por plan (las licencias ya emitidas siguen con acceso total)."
 }

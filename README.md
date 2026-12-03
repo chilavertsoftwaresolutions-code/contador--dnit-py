@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/releases).
 
-Versión actual: 3.0.0-dev.16 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.17 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.17
+
+- **Rubros** con tablero propio y datos de ejemplo, sobre la caja común del Minimercado: **Comedor / Copetería** (mesas, comandas, cuenta dividida), **Ferretería / Corralón** (venta fraccionada, listas de precio, presupuestos PDF), **Farmacia** (lotes, vencimientos, venta FEFO, recetario de apoyo), **Peluquería / Servicios** (agenda, comisiones), **Taller mecánico** (órdenes, historial por vehículo) y **Distribuidora / Preventa** (pedidos, hoja de carga y de ruta).
+- **Modo contador**: conciliación bancaria (CSV, Excel o texto), planilla IPS, RG 90 mensual y anual con egresos, portal del cliente en el servidor del estudio y lista de envíos SIFEN pendientes (no envía nada).
+- **Diseño renovado**: tableros con indicadores y gráfico de 7 días, asistente de primer uso, buscador global, vista de tablet y contraste AA en claro y oscuro.
+- **Licencias por plan** (Básico, Comercio, Contador, Completo o a medida). Las licencias ya emitidas siguen con acceso total. Sin permisos nuevos.
 
 ## Novedades de 3.0.0-dev.16
 
