@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.17.1 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.17.2 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.17.2
+
+- **Importar productos de otro sistema de cobro**: Excel (.xlsx), CSV o TXT (cualquier separador y codificación). Las columnas (código, descripción, precio, costo, stock, IVA, rubro, unidad, proveedor) se reconocen solas; mapeo a mano y plantillas por sistema; precios con formato 1.234.567 o 1.234,50; vista previa con errores por fila; actualizar o crear; elegir rubro y departamento; **deshacer** la última importación.
+- **Exportar** los productos a CSV o Excel y **plantilla vacía** para cargar desde cero.
+- **Pedir ayuda por mail** (con versión, ID de equipo y licencia) y aviso de **licencia por vencer** con «Pedir renovación por mail».
+- **Aviso de versión nueva** dentro de la app (una vez por día; sin Internet no molesta) y «Buscar actualizaciones» en Acerca de. Sin permisos nuevos.
 
 ## Novedades de 3.0.0-dev.17.1
 

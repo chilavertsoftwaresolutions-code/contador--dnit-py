@@ -1,6 +1,7 @@
 {
-  "version": "3.0.0-dev.17.1",
-  "versionCode": 21,
+  "version": "3.0.0-dev.17.2",
+  "versionCode": 22,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Verdulería con balanza (etiqueta EAN-13, Bluetooth SPP/BLE, simulador y peso manual), venta por monto libre con departamento e IVA por departamento, caja que vuelve sola a venta nueva, catálogo de rubros y datos separados por rubro. Correcciones: emisor incompleto, licencia sin RUC y stock negativo de la demo."
+  "notas": "Importar productos de otro sistema de cobro (Excel, CSV o TXT) con vista previa y deshacer; exportar y plantilla. Ayuda y renovación de licencia por mail. Aviso de versión nueva dentro de la app.",
+  "sha256": "ca1c5fcdcd2a3b77dc452d1df9d2b8439858c212fbbe0e5278b24daa333efde3"
 }
