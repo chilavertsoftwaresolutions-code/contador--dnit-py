@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0-dev.17",
-  "versionCode": 20,
+  "version": "3.0.0-dev.17.1",
+  "versionCode": 21,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Rubros nuevos con tablero propio y datos de ejemplo: Comedor, Ferretería, Farmacia, Peluquería, Taller y Distribuidora. Modo contador con conciliación bancaria, planilla IPS, RG 90 anual y egresos y portal del cliente. Diseño renovado con tableros, buscador global y licencias por plan (las licencias ya emitidas siguen con acceso total)."
+  "notas": "Verdulería con balanza (etiqueta EAN-13, Bluetooth SPP/BLE, simulador y peso manual), venta por monto libre con departamento e IVA por departamento, caja que vuelve sola a venta nueva, catálogo de rubros y datos separados por rubro. Correcciones: emisor incompleto, licencia sin RUC y stock negativo de la demo."
 }

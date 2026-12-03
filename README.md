@@ -8,7 +8,15 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/Contador-dnit-py/releases).
 
-Versión actual: 3.0.0-dev.17 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.17.1 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.17.1
+
+- **Verdulería**: venta por kilo, unidad o atado, PLU, tara, merma con motivo, precios del día y compra por bulto con costo por kg y margen. **Balanza**: etiqueta EAN-13 con peso o precio, balanza Bluetooth (SPP o BLE) con Systel, Kretz y CAS, simulador y peso manual.
+- **Venta por monto libre con departamento** (Pan, Verdura, Almacén…): se tipea el monto y se toca el departamento; el IVA lo pone el departamento (editable solo en Ajustes). Reporte por departamento.
+- **Caja**: vuelve sola a venta nueva después de cobrar («Ver / Imprimir»), atajos de teclado (Enter, F1–F8, F12, Supr) y quitar el último ítem.
+- **Catálogo de rubros**: tus rubros arriba y el resto en «Otros rubros». Productos, ventas y tableros separados por rubro (con opción de compartir).
+- Correcciones: aviso de emisor incompleto antes de cobrar (ticket interno no fiscal y botón para completar), aviso de licencia sin RUC, stock negativo en la demo. Sin permisos nuevos.
 
 ## Novedades de 3.0.0-dev.17
 
