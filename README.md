@@ -8,7 +8,15 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.18.1 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.19 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.19
+
+- **Alquileres** (rubro nuevo): cabañas, habitaciones, departamentos, quinchos o equipos por noche, día, hora, turno o mes, con temporada alta. Calendario de disponibilidad sin reservas superpuestas, tablero de recepción, **seña** (monto o %, con plazo y política de cancelación), depósito aparte, consumos, contrato temporal o mensual y recibo de seña.
+- **Firma registrada del prestador**: la dibujás una vez y sale sola en el bloque que te corresponde (mutuante, beneficiario, locador o quien recibe), nunca en el de otra persona. Podés firmar a mano cuando quieras.
+- **Anexo con copia de cédula** (frente y dorso) en pagaré, mutuo y contratos; si falta la foto, la app avisa y deja sacarla en el momento.
+- **WhatsApp**: catálogo con «Pedir por WhatsApp» y cartel QR, bandeja de pedidos (compartir o pegar el mensaje) y recordatorios que no salen en domingo ni feriado.
+- **Varias monedas**: precios en guaraníes con su equivalente en dólares, pesos y reales según tu cotización.
 
 ## Novedades de 3.0.0-dev.18.1
 
