@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.18 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.18.1 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.18.1
+
+- **Contrato de mutuo más profesional**, sin notas en el documento: formato de escribanía (letra serif, texto justificado, blanco y negro, margen para encuadernar, cláusulas «PRIMERA: OBJETO.-» con guiones de relleno, montos en letras y números). El aviso de tasa alta se ve solo en la pantalla antes de generar.
+- **Cuotas automáticas**: cargás monto, interés, cantidad de cuotas y frecuencia, y la app arma sola las fechas y los montos (fin de mes y años bisiestos incluidos). Ajustar una cuota puntual es opcional.
+- **Firma por roles**: antes de cada firma se ve en grande quién firma (mutuante, mutuario, fiador, testigos; en el pagaré, librador y avalista), con «Firma 2 de 4» y confirmación. Testigos opcionales (hasta 2) en el contrato.
+- **Pagaré y constancia de cancelación** con el mismo formato; **recibo de dinero** rediseñado (media hoja A5, ideal para WhatsApp e impresión en blanco y negro).
 
 ## Novedades de 3.0.0-dev.18
 

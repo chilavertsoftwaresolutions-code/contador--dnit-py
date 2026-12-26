@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.18",
-  "versionCode": 23,
+  "version": "3.0.0-dev.18.1",
+  "versionCode": 24,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Contrato de mutuo con aviso de tasa usuraria; constancia de cancelación y tarjeta de agradecimiento al terminar un préstamo; Modo Contador (Ley 6380) en Cobranzas; documentos con tipos y filtros; respaldo con contraseña de recuperación; diseño nuevo con modo oscuro.",
-  "sha256": "09e9708c0a45484d32e169a81769a4e1d3a8b0bdd7c621733fdd0ce947494bb8"
+  "notas": "Contrato de mutuo sin notas y en formato de escribanía; cuotas con fechas y montos automáticos; firma por roles (mutuante, mutuario, fiador, testigos; librador y avalista en el pagaré); pagaré y constancia con el mismo formato; recibo de dinero rediseñado (A5, blanco y negro).",
+  "sha256": "b31231ae1a8a4b78e33be51a70ba01af8385f686d5b07ca1e5c603285bac455f"
 }
