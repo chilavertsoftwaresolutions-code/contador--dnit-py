@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.17.2",
-  "versionCode": 22,
+  "version": "3.0.0-dev.18",
+  "versionCode": 23,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Importar productos de otro sistema de cobro (Excel, CSV o TXT) con vista previa y deshacer; exportar y plantilla. Ayuda y renovación de licencia por mail. Aviso de versión nueva dentro de la app.",
-  "sha256": "ca1c5fcdcd2a3b77dc452d1df9d2b8439858c212fbbe0e5278b24daa333efde3"
+  "notas": "Contrato de mutuo con aviso de tasa usuraria; constancia de cancelación y tarjeta de agradecimiento al terminar un préstamo; Modo Contador (Ley 6380) en Cobranzas; documentos con tipos y filtros; respaldo con contraseña de recuperación; diseño nuevo con modo oscuro.",
+  "sha256": "09e9708c0a45484d32e169a81769a4e1d3a8b0bdd7c621733fdd0ce947494bb8"
 }

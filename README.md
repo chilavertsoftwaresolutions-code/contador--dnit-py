@@ -8,7 +8,16 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.17.2 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.18 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.18
+
+- **Contrato de mutuo** (préstamo de consumo, Código Civil arts. 1292–1297) vinculado al pagaré, con cronograma, fiador opcional, certificación notarial opcional y **aviso si la tasa supera el límite usurario del BCP**. Modelo orientativo: conviene que lo revise un abogado o escribano.
+- Al cancelar un préstamo: **constancia de cancelación total** (PDF, con devolución o inutilización del pagaré) y **tarjeta de agradecimiento** para WhatsApp (imagen o PDF, texto editable).
+- **Modo Contador** en Cobranzas: resumen mensual (PDF, CSV, JSON) con IVA 10 % sobre intereses e IRE/IRP según la Ley 6380, obligaciones y parámetros. Documento interno: no reemplaza Marangatu.
+- **Documentos** con tipos y filtros (fotos cifradas dentro de la app, fuera de la galería); exportar el certificado SIFEN protegido.
+- Asistente con importes verificables, control de comprobantes duplicados, reglas fiscales con vigencia, respaldo con contraseña de recuperación y verificación, panel de diagnóstico.
+- **Diseño nuevo** con modo oscuro.
 
 ## Novedades de 3.0.0-dev.17.2
 
