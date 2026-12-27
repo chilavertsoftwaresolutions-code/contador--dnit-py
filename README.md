@@ -8,7 +8,16 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.22 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.23 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.23
+
+- **Caja rápida en todos los rubros** (minimercado, verdulería, comedor, ferretería, farmacia, peluquería, taller, distribuidora y alquileres): grilla de teclas favoritas por rubro, búsqueda y escaneo con bip y vibración, descuentos por ítem y por ticket, varios tickets en espera a la vez y diseño para tablet con atajos de teclado (F2 buscar, F4 descuento, F6 espera, F12 cobrar).
+- **Cobro mixto**: efectivo, transferencia, QR, débito, crédito y fiado combinados; botones de billetes de 2.000 a 100.000 y «Exacto» para el vuelto. Con fiado queda debiendo solo la parte fiada (lo demás se anota como entrega a cuenta).
+- **Apertura y cierre con arqueo por billete y moneda**, diferencia (sobrante/faltante), cajero por turno, ingresos y retiros con motivo.
+- **Firmas por rol en pantalla** (emite / entrega / recibe / autoriza) en presupuestos de ferretería, órdenes del taller y pedidos/remitos de la distribuidora, con PDF firmado.
+- **Tarjeta de fidelidad** por puntos o sellos, canje y saldo por WhatsApp (mensaje que enviás vos).
+- **Modo contador › Caja y rubros**: resumen del día o del mes por rubro (gravadas y exentas aparte), por medio de pago, por cajero y diferencias de arqueo.
 
 ## Novedades de 3.0.0-dev.22
 

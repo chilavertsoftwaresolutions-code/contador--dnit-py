@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.22",
-  "versionCode": 28,
+  "version": "3.0.0-dev.23",
+  "versionCode": 29,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Contrato de servicios al exterior: se genera solo con tus datos y los del cliente (bilingüe, PDF A4), lo firmás con tu certificado y el cliente lo firma o lo acepta; el respaldo «Contrato» de las facturas queda marcado.",
-  "sha256": "cc54f168e20718888672f4a06abdf40f9e464425abd937862069d11963e43a5b"
+  "notas": "Caja rápida para todos los rubros: teclas favoritas, escaneo con bip, descuentos, tickets en espera, pago mixto con fiado y vuelto por billetes, apertura y cierre con arqueo por billete y moneda, cajero por turno. Además: firmas por rol en remitos, pedidos y presupuestos, tarjeta de fidelidad y resumen de caja por rubro en el Modo contador.",
+  "sha256": "5877872c59619992aa6e74861a6bb9466660350c3674379d724a64896dda6190"
 }
