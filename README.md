@@ -8,7 +8,16 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.23 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.24 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.24
+
+- **Venta en dos acciones**: escaneás y tocás «Cobrar» (efectivo justo, o con «Paga con» si tipeás el monto). Sin pantalla de cobro, sin «¿Imprimir?», sin resumen para cerrar: un aviso de 3 s con «Deshacer» y «Reimprimir», y la caja queda vacía con el cursor en buscar. Vale en la Caja rápida (todos los rubros), en «Vender» y en el «Mostrador».
+- **Ticket automático**: con impresora Bluetooth elegida, sale solo apenas se cierra el cobro (1 o 2 copias, y apertura del cajón de dinero si querés). Si la impresora está apagada o lejos, la venta no se pierde: aviso con «Reintentar» y el ticket queda en cola para la próxima venta.
+- **La caja se abre sola** al primer cobro (fondo 0 y el último cajero); el conteo de billetes queda para el cierre.
+- **«Otro pago»**: tarjeta, QR, transferencia, pago mixto, fiado y billetes para el vuelto, cuando hacen falta.
+- **Carga rápida**: código nuevo → nombre y precio con el teclado listo, escaneo seguido con la cámara, nombre sugerido por código de barras (Open Food Facts, solo con internet) y categoría pendiente para completar después.
+- Además: canje automático de puntos en el ticket, PIN opcional por cajero, reintegro de la entrega al anular una venta fiada, bip en «Vender» y «Mostrador», aviso de receta en la caja de farmacia, cantidades con decimales y peso con balanza en la Caja rápida, checklist de recepción en el taller.
 
 ## Novedades de 3.0.0-dev.23
 

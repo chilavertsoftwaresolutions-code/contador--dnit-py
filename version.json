@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.23",
-  "versionCode": 29,
+  "version": "3.0.0-dev.24",
+  "versionCode": 30,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Caja rápida para todos los rubros: teclas favoritas, escaneo con bip, descuentos, tickets en espera, pago mixto con fiado y vuelto por billetes, apertura y cierre con arqueo por billete y moneda, cajero por turno. Además: firmas por rol en remitos, pedidos y presupuestos, tarjeta de fidelidad y resumen de caja por rubro en el Modo contador.",
-  "sha256": "5877872c59619992aa6e74861a6bb9466660350c3674379d724a64896dda6190"
+  "notas": "Venta más rápida: escaneás y tocás «Cobrar» (efectivo justo o con «Paga con») y listo; el ticket se imprime solo apenas se cierra el cobro, sin preguntar. Si la impresora no responde, la venta queda guardada y el ticket en cola con «Reintentar». La caja se abre sola. Tarjeta, QR, mixto y fiado en «Otro pago». Carga rápida de productos con escaneo seguido y nombre sugerido por código. Configurá copias y cajón en Configuración › Impresora térmica.",
+  "sha256": "0d877047febf7aa83fe06136ce10cfb8cf495e33f1cf2b65fb67c8695f12a1b7"
 }
