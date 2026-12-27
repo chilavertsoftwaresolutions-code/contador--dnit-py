@@ -8,7 +8,15 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.19 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.20 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.20
+
+- **Rediseño completo**: colores, letras y espacios unificados, buen contraste en claro y oscuro, botones de al menos 48 px.
+- **Tablero de inicio nuevo**: tu negocio, RUC y fecha; los números que importan según tu rubro; ventas o cobros de 7/30 días y «Para hoy» ordenado por prioridad.
+- **Un catálogo por rubro**: lo que cargás en el kiosco ya no aparece en la ferretería. «Compartir con otro rubro» crea una copia con su propio precio y stock.
+- **Venta a crédito desde el cobro**: la entrega entra a la caja, el saldo pasa a un préstamo con cuotas automáticas y, si lo tenés activado, sale el pagaré.
+- **Cuotas trimestrales y anuales** en los préstamos.
 
 ## Novedades de 3.0.0-dev.19
 

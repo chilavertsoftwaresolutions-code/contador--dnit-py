@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.19",
-  "versionCode": 25,
+  "version": "3.0.0-dev.20",
+  "versionCode": 26,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Nuevo rubro Alquileres (por noche, día, hora, turno o mes) con seña, depósito, calendario, tablero de recepción y contratos; firma registrada del prestador que sale sola en su bloque; anexo con copia de cédula; catálogo, pedidos y recordatorios por WhatsApp; precios en Gs., USD, ARS y BRL.",
-  "sha256": "33344bcfe8dd78d4852260fe915aef3063bb43a5beb2de26cfc9b4d0e47c12f1"
+  "notas": "Rediseño completo con tablero nuevo; cada rubro con su propio catálogo (lo del kiosco ya no aparece en ferretería); venta a crédito en cuotas desde el cobro con pagaré automático; cuotas trimestrales y anuales.",
+  "sha256": "b4acf4a76b9f1ca37463ee95c2e25ad0842771b2933a195f66ebce76b80e79fe"
 }
