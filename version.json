@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.24",
-  "versionCode": 30,
+  "version": "3.0.0-dev.25",
+  "versionCode": 31,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Venta más rápida: escaneás y tocás «Cobrar» (efectivo justo o con «Paga con») y listo; el ticket se imprime solo apenas se cierra el cobro, sin preguntar. Si la impresora no responde, la venta queda guardada y el ticket en cola con «Reintentar». La caja se abre sola. Tarjeta, QR, mixto y fiado en «Otro pago». Carga rápida de productos con escaneo seguido y nombre sugerido por código. Configurá copias y cajón en Configuración › Impresora térmica.",
-  "sha256": "0d877047febf7aa83fe06136ce10cfb8cf495e33f1cf2b65fb67c8695f12a1b7"
+  "notas": "Caja y ventas: cobrá en guaraníes, pesos, reales o dólares con la cotización del día (el vuelto siempre en Gs.); precios de productos en otra moneda; promos automáticas (2x1, combos, horario, medio de pago, por vencer, mayorista) y cupones; devoluciones con nota de crédito y saldo a favor; cierre por medio y moneda con cierre Z; cobro con tu QR en pantalla completa; PIN del encargado y cambio de cajero con PIN. El cobro en efectivo sigue siendo escanear y «Cobrar», con el ticket impreso solo.",
+  "sha256": "6ebfc7d5d266c04e75dcd8d2e302e93de48a4d70ceec0a9f05e68713e30d1897"
 }

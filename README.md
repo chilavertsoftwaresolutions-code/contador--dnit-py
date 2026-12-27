@@ -8,7 +8,17 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.24 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25
+
+- **Multimoneda en la caja**: elegí qué monedas usa el comercio (Gs., AR$, R$, US$) y la principal. Cobrás en otra moneda con un toque (billetes rápidos de cada moneda) y el vuelto sale siempre en guaraníes. Cotización del día editable, con margen a favor del comercio y botón opcional para traer una cotización pública de referencia. La venta, la factura y el IVA siempre en Gs.
+- **Precios en otra moneda**: en la ficha y en la carga rápida elegís la moneda del precio y del costo; «fijo en su moneda» se recalcula en Gs. al cambiar la cotización. Etiquetas de góndola con el precio en dos monedas.
+- **Promos automáticas**: 2x1/NxM, combos a precio fijo, % por día u horario, % por medio de pago, % a productos por vencer y precio mayorista por cantidad, con prioridad y «no acumulable». Se aplican solas y se ven en el ticket. Cupones impresos que se validan al escanearlos. Efectividad de cada promo.
+- **Devoluciones con nota de crédito**: buscás o escaneás el ticket (trae QR), devolvés todo o parte, se repone el stock y se devuelve por el medio original, en efectivo o como saldo a favor (vale). Descuenta los puntos ganados y baja el fiado. Con factura, arma el XML de la nota de crédito en PRUEBA (no se envía).
+- **Cierre por medio de pago y moneda**: esperado contra contado, billetes físicos de cada moneda, observación, por cajero; cierre Z en la térmica y resumen del día para compartir (texto o PDF) con el menú del teléfono.
+- **Cobro con QR**: cargás tu QR estático o alias (Mercado Pago, ueno, Bancard…) y al cobrar se muestra en pantalla completa con el monto; confirmás «Pagado».
+- Además: cambio de cajero con PIN sin cerrar la caja, PIN del encargado para anulaciones/descuentos grandes, cajón sin venta y ventas bajo costo (con registro), hasta 3 ventas en espera, «6*» + escaneo, pago guiado en varias monedas, límite de fiado por cliente, comparativo con el mismo día de la semana pasada y alerta de faltantes por cajero.
 
 ## Novedades de 3.0.0-dev.24
 
