@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.20",
-  "versionCode": 26,
+  "version": "3.0.0-dev.21",
+  "versionCode": 27,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Rediseño completo con tablero nuevo; cada rubro con su propio catálogo (lo del kiosco ya no aparece en ferretería); venta a crédito en cuotas desde el cobro con pagaré automático; cuotas trimestrales y anuales.",
-  "sha256": "b4acf4a76b9f1ca37463ee95c2e25ad0842771b2933a195f66ebce76b80e79fe"
+  "notas": "Nuevo rubro Servicios de software al exterior (factura exenta en guaraníes a clientes del exterior, con checklist de respaldos); factura electrónica SIFEN según el MT v150 en ambiente de PRUEBA (producción bloqueada hasta tu confirmación); clientes separados por rubro sin duplicar deudas; «Vencen hoy» igual en Cobranzas y el inicio.",
+  "sha256": "73d09e852a5caa862d439306ca3edd79eb44bc1ca21f9c048b97257895548753"
 }

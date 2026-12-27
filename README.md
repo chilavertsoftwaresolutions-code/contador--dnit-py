@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.20 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.21 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.21
+
+- **Nuevo rubro «Servicios de software al exterior»**: clientes del exterior (país, documento tributario, dirección), servicios exentos de IVA (desarrollo, mantenimiento, soporte, horas, abono mensual; nunca «licencia» ni «venta de software»), contratos con facturación automática por abono, horas o hitos, factura en guaraníes con el monto que cargás vos (el dato en dólares y el tipo de cambio quedan solo como nota) y checklist de respaldos (contrato, uso en el exterior, pago del exterior con comprobante). La nota de la DNIT (CV 428 / CV 677) está en la app, no en la factura.
+- **Factura electrónica SIFEN** según el Manual Técnico v150: operación con cliente del exterior (B2F) e ítems exentos, leyenda del ambiente de prueba de la Guía de Pruebas, plazo de 72 h para enviar, KuDE con el país del cliente. **Producción bloqueada** hasta que la confirmes.
+- **Clientes por rubro**: cada rubro ve sus clientes; una deuda nunca se duplica. Aviso «Revisar clientes» para los que quedaron sin rubro o con saldo en dos rubros. Alta de cliente desde el fiado.
+- **«Vencen hoy»** cuenta lo mismo en Cobranzas y en el inicio (cuotas que vencen hoy).
 
 ## Novedades de 3.0.0-dev.20
 
