@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.21 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.22 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.22
+
+- **Contrato de servicios al exterior automático**: desde el cliente o el contrato, «Generar contrato» arma el contrato bilingüe (manda el español) con tus datos de Facturación electrónica y los del cliente, la modalidad y el precio tal como los cargaste (sin conversión), el Anexo A de servicios y el Anexo B de hitos. La cláusula 2 (uso exclusivo en el exterior, cliente no residente, aviso y constancias) es fija. Si falta un dato, te dice cuál y te lleva al campo.
+- **PDF A4** con número de contrato, páginas numeradas y SHA-256 del contenido en el pie; vista previa y compartir.
+- **Firma electrónica**: firmás el PDF (PAdES) con tu .p12 de facturación u otro para documentos; la contraseña se pide en el momento y no se guarda. El cliente lo devuelve firmado y la app verifica las firmas y que la tuya siga intacta; si no tiene certificado, se registra su aceptación electrónica (firma simple) con constancia.
+- **Checklist de la factura**: el contrato firmado por ambos (o aceptado) marca solo el respaldo «Contrato/pedido»; generado sin firmar queda como aviso parcial.
 
 ## Novedades de 3.0.0-dev.21
 
