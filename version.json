@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.3",
-  "versionCode": 34,
+  "version": "3.0.0-dev.25.4",
+  "versionCode": 35,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Corrige: en Argentina la caja, monto libre y cobro mostraban guaraníes. Ahora el monto libre, «Agregar», la moneda de cobro (ARS, seleccionada), «Paga con», el vuelto y el ticket salen en pesos ($). El cambio de país se aplica al instante en la caja abierta y en Ajustes, sin reiniciar. En Paraguay no cambia nada.",
-  "sha256": "31a0ae5cd4597852e91fb26971df70084f9b6acb0d7a07100084a42b3745bb6c"
+  "notas": "Caja completa y Argentina bien: mesas, órdenes de taller, turnos, pedidos y reservas se cobran con la caja única (medios combinables, varias monedas, promos, fiado con límite, propina aparte). Precios de la carta y servicios en US$, R$ o AR$. Argentina: centavos opcionales, cada venta guarda su moneda y licencia por CUIT. Cotizaciones de otro país quedan «a revisar». Etiquetas de góndola en PDF y EAN-13 en el ticket.",
+  "sha256": "8c2a1aa5868275272f88787321bdb053f0b8f3f515f07e9c9bed41fc03ee6d55"
 }

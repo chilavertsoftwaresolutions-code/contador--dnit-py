@@ -8,7 +8,16 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.3 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.4 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.4
+
+- **Caja única para todos los rubros**: las mesas del Comedor (todo junto, por persona o partes iguales), las órdenes del Taller, los turnos de Peluquería, los pedidos de Distribuidora y las reservas de Alquileres se cobran con la misma pantalla de la caja: medios combinables, billetes rápidos y vuelto, varias monedas, promos automáticas, fiado con límite por cliente y factura.
+- **Propina aparte** (Comedor y Peluquería), sugerida al 10 %, editable o sin propina; no entra en la venta ni en el IVA.
+- **Precios en otra moneda** para la carta, los servicios y la mano de obra (US$, R$ o AR$), convertidos con la cotización del día.
+- **Argentina**: centavos opcionales en pesos, cada venta guarda su moneda original (el ticket la respeta aunque cambies de país) y licencia por CUIT además de RUC.
+- **Cotizaciones de otro país «a revisar»**: si cambiás de país, las cotizaciones cargadas en el anterior no se usan hasta que las cargues de nuevo. No se borra nada.
+- **Códigos de barras**: EAN-13 opcional en el ticket térmico y etiquetas de góndola en PDF (hoja A4 de 21 etiquetas).
 
 ## Novedades de 3.0.0-dev.25.3
 
