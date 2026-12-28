@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.5",
-  "versionCode": 36,
+  "version": "3.0.0-dev.25.5.1",
+  "versionCode": 37,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Autocompletar productos por código de barras: al escanear o tipear un código nuevo se proponen nombre, marca y presentación desde una base incluida de más de 25.000 productos de Paraguay y Argentina (sin internet) o, si no está, desde Open Food Facts por internet (se envía solo el código; se puede apagar). El precio lo cargás vos y siempre confirmás antes de guardar. Datos de productos: Open Food Facts, licencia ODbL.",
-  "sha256": "03b8421bd92dc4c3a762704e90eaa35d846eb724ae1922e2b747d0250710f988"
+  "notas": "Correcciones: en teléfonos chicos con el teclado abierto, la pantalla Vender se puede desplazar y el botón Cobrar ya no queda tapado; en el cobro y en «Varias monedas» el botón Confirmar sube por encima del teclado; editar un producto ya no borra su proveedor ni su departamento; copiar un producto a otro rubro conserva marca y presentación.",
+  "sha256": "4ae5239e82b5174aee5e05dd17ac4f93504f570d4e0f60e4dcb2afbce11dbefe"
 }
