@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.2 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.3 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.3
+
+- **Corrige: en Argentina la caja, monto libre y cobro mostraban guaraníes.** El teclado de monto libre y su botón «Agregar», la moneda de cobro (ahora **ARS**, seleccionada por defecto), «Paga con», el vuelto, los avisos de venta, el ticket, el reporte por departamento y los presupuestos de Ferretería/Taller/Distribuidora salen en pesos ($).
+- Si la caja se había configurado en Paraguay con pesos argentinos como moneda extra o principal, en Argentina esos pesos pasan a ser la moneda principal (sin borrar datos).
+- El cambio de país se aplica al instante en la caja abierta y en Ajustes, sin reiniciar la app.
+- En Paraguay no cambia nada.
 
 ## Novedades de 3.0.0-dev.25.2
 

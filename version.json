@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.2",
-  "versionCode": 33,
+  "version": "3.0.0-dev.25.3",
+  "versionCode": 34,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Nuevo ajuste «País»: Paraguay (como siempre) o Argentina (pesos $, IVA 21 %, 10,5 %, 27 % y exento, CUIT y comprobante sugerido A/B/C en el ticket no fiscal; factura ARCA próximamente). Modo escáner: el lector de códigos funciona sin que aparezca el teclado en pantalla. Ticket por rubro: cada venta sale con el nombre y el formato de su rubro. Monto libre por rubro (Comedor, Peluquería, Taller, Alquileres con su propio departamento). Las mesas que quedan vacías se liberan solas.",
-  "sha256": "3d12f7efbe32a8f5715e86518f21ee2e45c08bdb40b077ffba10f51faa370159"
+  "notas": "Corrige: en Argentina la caja, monto libre y cobro mostraban guaraníes. Ahora el monto libre, «Agregar», la moneda de cobro (ARS, seleccionada), «Paga con», el vuelto y el ticket salen en pesos ($). El cambio de país se aplica al instante en la caja abierta y en Ajustes, sin reiniciar. En Paraguay no cambia nada.",
+  "sha256": "31a0ae5cd4597852e91fb26971df70084f9b6acb0d7a07100084a42b3745bb6c"
 }
