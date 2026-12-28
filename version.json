@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.1",
-  "versionCode": 32,
+  "version": "3.0.0-dev.25.2",
+  "versionCode": 33,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Una sola caja para todos los rubros: Vender, Caja rápida y Mostrador tienen monedas con billetes rápidos, promos, espera, QR, Otro pago, descuentos, cambio de cajero, devoluciones con NC y cierre Z. Monto libre rápido: tipeá el monto y Enter (va a Almacén, configurable); «6*1000» = 6 x Gs. 1.000. Cada venta arranca en guaraníes (o en la moneda principal del comercio).",
-  "sha256": "9ef53931044b09dafc74a49cc9a572c8752121d1fd3f2e7de42fd95961ae91c6"
+  "notas": "Nuevo ajuste «País»: Paraguay (como siempre) o Argentina (pesos $, IVA 21 %, 10,5 %, 27 % y exento, CUIT y comprobante sugerido A/B/C en el ticket no fiscal; factura ARCA próximamente). Modo escáner: el lector de códigos funciona sin que aparezca el teclado en pantalla. Ticket por rubro: cada venta sale con el nombre y el formato de su rubro. Monto libre por rubro (Comedor, Peluquería, Taller, Alquileres con su propio departamento). Las mesas que quedan vacías se liberan solas.",
+  "sha256": "3d12f7efbe32a8f5715e86518f21ee2e45c08bdb40b077ffba10f51faa370159"
 }

@@ -8,7 +8,18 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.1 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.2 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.2
+
+- **País del comercio** (Ajustes › País y moneda, y en el asistente de primer uso): **Paraguay** por defecto, con todo como hasta ahora, o **Argentina**. Si ya usabas la app, quedás en Paraguay sin perder nada.
+- **Argentina**: moneda principal en pesos ($); IVA 21 %, 10,5 %, 27 % y exento (contenido en el precio); CUIT/CUIL/DNI con control del dígito verificador del CUIT; condición frente al IVA del comercio y del cliente (Responsable Inscripto, Monotributo, Exento, Consumidor Final) y tipo de comprobante **sugerido** (A, B o C) solo como texto en el ticket no fiscal. El ticket y los reportes no mencionan DNIT, RUC ni SIFEN; el modo contador y los módulos fiscales de Paraguay se ocultan.
+- **Factura electrónica ARCA**: el lugar del módulo ya está, **próximamente** (no envía nada).
+- **Modo escáner**: en la caja el lector de códigos funciona sin que aparezca el teclado en pantalla (ícono de teclado para tipear a mano).
+- **Ticket por rubro**: el encabezado lleva el nombre del comercio o del rubro de la venta, y cada rubro puede tener su propio formato (Comedor: mesa, mozo, propina sugerida; Farmacia: receta y lote; Taller: OT y vehículo…).
+- **Monto libre por rubro**: Comedor, Peluquería, Taller y Alquileres usan su propio departamento.
+- **Mesas vacías liberadas**: una mesa que queda sin ítems se libera sola.
+- Pensado para sumar después otros países de habla hispana (Uruguay, Chile, México…): cada país es un perfil de datos.
 
 ## Novedades de 3.0.0-dev.25.1
 
