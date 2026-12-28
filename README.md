@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.4 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.5 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.5
+
+- **Autocompletar productos por código de barras**: al escanear o tipear un código que no está en tu catálogo, la app propone nombre, marca y presentación. Busca primero en una **base incluida de 25.610 productos de Paraguay (2.482) y Argentina (23.638)** que funciona sin internet y, si no está, consulta **Open Food Facts** por internet (Open Products Facts y Open Beauty Facts como respaldo).
+- **Solo se envía el código de barras** (ningún dato tuyo, de tu negocio ni de tus clientes). Las respuestas se guardan 7 días en el teléfono. Se apaga en Configuración › Carga rápida › «Buscar datos de productos en internet (Open Food Facts)».
+- **El precio nunca se completa solo**: lo cargás vos, y siempre confirmás antes de guardar («Datos de Open Food Facts (ODbL), revisalos»).
+- Datos de productos: Open Food Facts, licencia ODbL. El extracto incluido está publicado en [`datos/`](datos/OFF_DATA.md) bajo la misma licencia, con el script que lo genera ([`tools/off_extract.py`](tools/off_extract.py)).
 
 ## Novedades de 3.0.0-dev.25.4
 
