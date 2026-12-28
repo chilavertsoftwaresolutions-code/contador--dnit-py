@@ -8,7 +8,16 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.1 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.1
+
+- **Una sola caja para todos los rubros**: «Vender», «Caja rápida» y «Mostrador» (Farmacia y Ferretería) son la misma caja, con todo lo de dev.25: monedas con billetes rápidos (vuelto en Gs.), promos automáticas, tickets en espera, cobro con QR, «Otro pago», descuentos, cambio de cajero con PIN, devoluciones con nota de crédito y cierre por medio y moneda (Z). Farmacia sigue pidiendo la receta al cobrar y Ferretería mantiene listas de precio y presentaciones.
+- **Monto libre automático**: tipeás el monto (hasta 7 dígitos) y Enter: se agrega directo al departamento por defecto (Almacén, IVA 10 %; en Verdulería, Verdura y frutas 5 %), sin preguntar nada. «6*1000» = 6 x Gs. 1.000. Si el número es un código cargado, va el producto; 8 dígitos o más es un código de barras (si no existe, alta rápida). El botón «Monto libre» solo pide el monto.
+- En la caja ya no se elige departamento: la fila de departamentos queda oculta (se puede mostrar en Ajustes) y el departamento del monto libre se elige en Ajustes.
+- Cada venta nueva arranca en la moneda principal del comercio (por defecto guaraníes).
+- **Importar productos desde Excel 97-2003 (.xls)**: el listado de artículos que exportan sistemas de caja como «Software América» (Módulo Visualizador → Excel) se importa directo, sin convertirlo: mapeo de columnas, vista previa con errores, duplicados por código (actualizar u omitir) e informe. Si el .xls está dañado o cifrado, la app avisa que lo guardes como .xlsx o CSV.
+- Correcciones: el límite de fiado por cliente ahora también frena los cobros de mesas, órdenes, turnos y pedidos; «Ajustes de la caja» desde el menú de la caja (Comedor y Alquileres no los tenían); un desborde de pantalla en la caja de Alquileres.
 
 ## Novedades de 3.0.0-dev.25
 
