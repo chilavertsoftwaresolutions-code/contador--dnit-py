@@ -8,7 +8,17 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.5.1 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.5.2 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.5.2
+
+Cambios chicos de pantalla pensados para la tablet en horizontal (Minimercado / Kiosco):
+
+- **Menú lateral ocultable**: botón **☰** en la barra para esconderlo o mostrarlo. En **Vender** y **Caja rápida** arranca oculto («modo cajero»); con el menú oculto, ☰ lo abre por encima y se cierra al elegir. En las demás pantallas se recuerda la última elección («Fijar menú al costado»).
+- **Personalizar menú**: al final del menú, con pulsación larga sobre un ítem o en **Configuración**, destildá lo que no usás. Inicio, Vender y Configuración no se pueden ocultar; lo oculto se sigue abriendo desde «Personalizar menú».
+- **Billetes rápidos** (1.000, 2.000, 10.000, 20.000…): ya no quedan cortados contra el borde; en tablet bajan de renglón y en el teléfono la fila muestra su barra de desplazamiento.
+- **Más lugar para vender**: con el menú oculto, las teclas rápidas ganan columnas y el ticket se ensancha.
+- **VUELTO en grande**: al confirmar un cobro con vuelto aparece «VUELTO $ 3.500» a pantalla casi completa unos segundos (se cierra solo, con un toque o con Enter, y no frena el siguiente ticket). También en Caja rápida, Varias monedas y mesa/turno. Se apaga o se cambia la duración en **Configuración › Ventas**.
 
 ## Novedades de 3.0.0-dev.25.5.1
 

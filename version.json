@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.5.1",
-  "versionCode": 37,
+  "version": "3.0.0-dev.25.5.2",
+  "versionCode": 38,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Correcciones: en teléfonos chicos con el teclado abierto, la pantalla Vender se puede desplazar y el botón Cobrar ya no queda tapado; en el cobro y en «Varias monedas» el botón Confirmar sube por encima del teclado; editar un producto ya no borra su proveedor ni su departamento; copiar un producto a otro rubro conserva marca y presentación.",
-  "sha256": "4ae5239e82b5174aee5e05dd17ac4f93504f570d4e0f60e4dcb2afbce11dbefe"
+  "notas": "Tablet: en Vender el menú lateral arranca oculto (más lugar para el cajero); el botón ☰ de la barra lo muestra u oculta y se recuerda la elección. «Personalizar menú» (al final del menú, con pulsación larga o en Configuración) oculta lo que no usás. Los billetes rápidos ya no quedan cortados y la caja aprovecha el ancho disponible. Nuevo: al cobrar con vuelto, el VUELTO aparece en grande unos segundos (se puede apagar o cambiar la duración en Configuración).",
+  "sha256": "9eaa563c60e5864e1ddcaf40a00176a00cab02f0d524d4b14b3eb287e6ab72bf"
 }
