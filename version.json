@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.5.2",
-  "versionCode": 38,
+  "version": "3.0.0-dev.25.5.3",
+  "versionCode": 39,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Tablet: en Vender el menú lateral arranca oculto (más lugar para el cajero); el botón ☰ de la barra lo muestra u oculta y se recuerda la elección. «Personalizar menú» (al final del menú, con pulsación larga o en Configuración) oculta lo que no usás. Los billetes rápidos ya no quedan cortados y la caja aprovecha el ancho disponible. Nuevo: al cobrar con vuelto, el VUELTO aparece en grande unos segundos (se puede apagar o cambiar la duración en Configuración).",
-  "sha256": "9eaa563c60e5864e1ddcaf40a00176a00cab02f0d524d4b14b3eb287e6ab72bf"
+  "notas": "Base de productos más completa: además de alimentos, higiene y perfumería (Open Beauty Facts) y limpieza, bazar y otros (Open Products Facts), también vinos y bebidas alcohólicas: 26.130 productos de Paraguay y Argentina incluidos, sin internet. Si un código no está, se busca en Open Food Facts, luego en Open Beauty Facts y luego en Open Products Facts. El precio siempre lo cargás vos.",
+  "sha256": "a9289a6705351d09b5e42883eac4ca7aca00ce6522add077a92d62170196d892"
 }
