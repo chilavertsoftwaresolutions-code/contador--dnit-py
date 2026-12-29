@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.10",
-  "versionCode": 44,
+  "version": "3.0.0-dev.25.11",
+  "versionCode": 45,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Terminales Sunmi (V2s y similares): la impresora interna se usa sola, directo por ESC/POS (tickets, cierre y etiquetas en negro puro, sin pasar por el servicio de impresión de Android que dejaba el ticket en blanco). En Sunmi, «Paga con» y los campos de monto abren un teclado numérico en pantalla, y tocar el buscador abre el teclado. Etiqueta de góndola para térmica de 58 mm: sin borde, nombre, nombre corto y fecha, precio por litro o kilo, PRECIO GRANDE y código de barras a todo el ancho (o PDF de 58 mm); la hoja A4 sigue. En celulares y tablets comunes todo sigue igual.",
-  "sha256": "972abe203c30e66e51bdc778300c9cdcf068fddbcafe82b0fd4c879ea1a37287"
+  "notas": "Sunmi (V2s y similares): el ticket ya no sale en blanco. La impresora interna no imprimía el texto que manda la app (solo el QR); ahora en Sunmi todo el texto (tickets, recibos, cierre, etiquetas y la prueba) sale dibujado como imagen en negro puro. La «Prueba de impresión» en Sunmi agrega un diagnóstico. Si el Bluetooth está apagado avisa «Prendé el Bluetooth para la impresora interna» y reintenta una vez si falla la conexión. Etiqueta de góndola más rectangular (58 × 37 mm, como la del súper). Nuevo «Modo góndola»: escanear, cambiar el precio e imprimir la etiqueta en un toque. En celulares y tablets lo demás sigue igual.",
+  "sha256": "5d2df5293591653e3f40272dd066eb363703c467c28799fcde431224423723ca"
 }
