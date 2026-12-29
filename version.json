@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.9",
-  "versionCode": 43,
+  "version": "3.0.0-dev.25.10",
+  "versionCode": 44,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Multi-caja por Google Drive activada: varios celulares del mismo negocio comparten ventas, stock y productos en la carpeta oculta y cifrada de la app en el Google Drive del dueño (sin servidor y sin costo). En etapa de prueba: por ahora solo entran las cuentas de Google autorizadas. Alquileres emite RECIBO (R-000001) con Recibí de, monto en letras, seña/saldo, firma y aclaración, sin IVA; cada rubro elige ticket o recibo. Rubros propios con tu nombre (ticket o recibo y datos propios). Diseño del comprobante: logo, nombre, RUC/CUIT, pie, mostrar u ocultar IVA, vuelto, medio de pago y QR, tamaño 58/80 mm o A4, con vista previa.",
-  "sha256": "09aed4f4530fe9f48c63b929993ba79238480b302edc8aa80fea7a470b1457d8"
+  "notas": "Terminales Sunmi (V2s y similares): la impresora interna se usa sola, directo por ESC/POS (tickets, cierre y etiquetas en negro puro, sin pasar por el servicio de impresión de Android que dejaba el ticket en blanco). En Sunmi, «Paga con» y los campos de monto abren un teclado numérico en pantalla, y tocar el buscador abre el teclado. Etiqueta de góndola para térmica de 58 mm: sin borde, nombre, nombre corto y fecha, precio por litro o kilo, PRECIO GRANDE y código de barras a todo el ancho (o PDF de 58 mm); la hoja A4 sigue. En celulares y tablets comunes todo sigue igual.",
+  "sha256": "972abe203c30e66e51bdc778300c9cdcf068fddbcafe82b0fd4c879ea1a37287"
 }

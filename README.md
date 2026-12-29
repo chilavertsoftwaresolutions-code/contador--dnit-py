@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.9 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.10 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.10
+
+- **Terminales Sunmi (V2s y similares)**: la app detecta la Sunmi y usa su impresora interna sola (dispositivo «InnerPrinter»), directo por ESC/POS: tickets, recibos, cierre y etiquetas salen en negro nítido. Antes el ticket iba por el servicio de impresión de Android y salía en blanco. Si se eligió otra impresora, se respeta.
+- **Montos en Sunmi**: «Paga con» y los campos de monto abren un teclado numérico grande en pantalla; tocar el buscador de la caja abre el teclado de Android aunque el modo escáner esté encendido.
+- **Etiqueta de góndola en térmica 58 mm**: sin borde; nombre completo; nombre corto y fecha; contenido y precio por litro o kilo (p. ej. «170 G x 1 KG $ 61.764,71»); PRECIO GRANDE casi a todo el ancho; código de barras EAN-13 a todo el ancho con el número abajo; una tras otra con corte. Sin térmica, PDF de 58 mm. La hoja A4 de 21 etiquetas sigue.
+- En celulares y tablets comunes todo sigue igual que en 25.9.
 
 ## Novedades de 3.0.0-dev.25.9 (incluye 25.8)
 
