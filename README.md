@@ -8,7 +8,17 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.7 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.9 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.9 (incluye 25.8)
+
+- **Mis rubros**: creá rubros con tu propio nombre (una cancha, clases, un club…), en blanco o basados en uno existente; elegí si emiten ticket o recibo y qué datos lleva el comprobante (Socio Nº, Mes, Alumno…), que el cajero completa al cobrar. Menú de la caja › «Mis rubros».
+- **Diseño del comprobante por rubro**: logo, nombre de fantasía, RUC/CUIT, dirección, teléfono, texto de pie; mostrar u ocultar liquidación del IVA, vuelto, medio de pago y código QR; tamaño 58 mm, 80 mm o A4. Vista previa antes de guardar.
+
+- **Multi-caja por Google Drive, activada**: en la caja, menú «Multi-caja». El dueño toca «Soy el dueño: Conectar Google» y aparece un QR; en cada celular extra se toca «Vincular este celular», se escanea el QR y se entra con la **misma cuenta de Google del dueño**. «Actualizar datos» (y al abrir la caja con internet) sube y baja ventas, movimientos de stock y productos. Los datos viajan cifrados a la carpeta oculta de la app en el Drive del dueño: sin servidor y sin costo.
+- **Recibo para Alquileres**: los cobros de reservas (seña, a cuenta, saldo) salen como **RECIBO R-000001** (numeración propia): «Recibí de», el monto en números y en letras, bien alquilado, fechas de uso, n.º de reserva, seña / total pagado / saldo pendiente, medio de pago, firma y aclaración. Sin liquidación del IVA y con vuelto solo si hubo. En PDF y en la térmica de 58/80 mm.
+- **Ticket o recibo por rubro**: venta de mercadería y gastronomía emiten ticket; alquileres y servicios profesionales, recibo. Se cambia en Ajustes › Formato del ticket.
+- **Etapa de prueba de Google**: por ahora solo pueden entrar las cuentas de Google autorizadas. Si Google muestra «Esta app no está verificada», tocá «Continuar».
 
 ## Novedades de 3.0.0-dev.25.7
 

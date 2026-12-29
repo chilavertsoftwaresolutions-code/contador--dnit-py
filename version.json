@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.7",
-  "versionCode": 41,
+  "version": "3.0.0-dev.25.9",
+  "versionCode": 43,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Reparto: pedidos a domicilio con estados, el repartidor comparte su ubicación (solo cuando él toca, con permiso) y el cliente recibe por WhatsApp un link de OpenStreetMap. Base de productos con Brasil, Uruguay, Chile y Bolivia (90.001 productos). Compartir tus productos en CSV (solo código, nombre, marca y presentación; nunca precios). Multi-caja por Google Drive: preparado, se activa más adelante.",
-  "sha256": "7f119441c768c52431cb84d59044e57bee6b12b12a8ced302d1d1b1a8ff3957a"
+  "notas": "Multi-caja por Google Drive activada: varios celulares del mismo negocio comparten ventas, stock y productos en la carpeta oculta y cifrada de la app en el Google Drive del dueño (sin servidor y sin costo). En etapa de prueba: por ahora solo entran las cuentas de Google autorizadas. Alquileres emite RECIBO (R-000001) con Recibí de, monto en letras, seña/saldo, firma y aclaración, sin IVA; cada rubro elige ticket o recibo. Rubros propios con tu nombre (ticket o recibo y datos propios). Diseño del comprobante: logo, nombre, RUC/CUIT, pie, mostrar u ocultar IVA, vuelto, medio de pago y QR, tamaño 58/80 mm o A4, con vista previa.",
+  "sha256": "09aed4f4530fe9f48c63b929993ba79238480b302edc8aa80fea7a470b1457d8"
 }
