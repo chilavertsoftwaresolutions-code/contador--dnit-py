@@ -8,7 +8,15 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.5.3 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.6 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.6
+
+- **Argentina, billetes y montos grandes**: botones de $ 10 a $ 20.000 (el billete mayor vigente) y sin tope de 100.000 en el ticket, lo que paga el cliente, el cobro mixto y el vuelto. En «Otro pago» hay un botón «Otro monto» para tipear con cuánto paga.
+- **La caja en la moneda del país**: retiros, ingresos, fondo y cierre muestran $ en Argentina (antes decía Gs.).
+- **Cambio de país sin restos**: al pasar de Argentina a Paraguay (o al revés) la caja, los botones rápidos y los reportes muestran solo los productos y las ventas de ese país. No se borra nada: al volver, está todo.
+- **Paraguay, varias monedas**: además de cobrar en Gs., $, R$ y US$ mezclados, ahora podés dar el **vuelto en la moneda que elijas** (unidades enteras y el resto en Gs.). El arqueo y el cierre separan cada moneda.
+- **Argentina, precios de referencia SEPA**: 74.930 productos con código de barras (limpieza, vinos, perfumería, almacén…) con nombre, marca, presentación y **precio de referencia** (mediana nacional del 28/12/2026). Se precarga al dar de alta un producto y lo cambiás si no corresponde. Fuente: SEPA, Secretaría de Comercio de la Nación, licencia [CC BY 4.0](datos/SEPA_DATA.md).
 
 ## Novedades de 3.0.0-dev.25.5.3
 
