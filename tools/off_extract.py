@@ -151,6 +151,14 @@ def nombre_de(pn):
     return next(iter(por.values()), '')
 
 
+# 3.0.0-dev.25.7 (--vecinos): también Brasil, Uruguay, Chile y Bolivia (bit 4), por etiqueta de país o prefijo GS1
+# (Brasil 789/790, Uruguay 773, Chile 780, Bolivia 777): son productos que se venden en las fronteras de PY y AR.
+VECINOS = False
+TAGS_VECINOS = ('en:brazil', 'en:uruguay', 'en:chile', 'en:bolivia')
+PREF_VECINOS = ('789', '790', '773', '780', '777')
+_PRE_VEC = re.compile(r'0{0,2}(784|779|789|790|773|780|777)')
+
+
 def paises_de(code, tags):
     tags = tags or []
     b = 0
@@ -159,7 +167,17 @@ def paises_de(code, tags):
         b |= 1
     if 'en:argentina' in tags or c.startswith('779'):
         b |= 2
+    if VECINOS and (any(t in tags for t in TAGS_VECINOS) or c.startswith(PREF_VECINOS)):
+        b |= 4
     return b
+
+
+def _interesa(linea):
+    if 'en:paraguay' in linea or 'en:argentina' in linea:
+        return True
+    if VECINOS and any(t in linea for t in TAGS_VECINOS):
+        return True
+    return False
 
 
 def descargar(dir_tmp, parquet=True):
@@ -211,7 +229,7 @@ def leer_jsonl(ruta, fuente):
     out = {}
     with gzip.open(ruta, 'rt', encoding='utf-8', errors='replace') as f:
         for linea in f:
-            if 'en:paraguay' not in linea and 'en:argentina' not in linea and '784' not in linea and '779' not in linea:
+            if not _interesa(linea) and '784' not in linea and '779' not in linea and not (VECINOS and any(x in linea for x in PREF_VECINOS)):
                 continue
             try:
                 r = json.loads(linea)
@@ -240,7 +258,7 @@ def leer_off_csv(ruta):
         cab = f.readline().rstrip('\n').split('\t')
         ix = {k: cab.index(k) for k in ('code', 'product_name', 'generic_name', 'brands', 'quantity', 'countries_tags', 'categories_tags')}
         for linea in f:
-            if 'en:paraguay' not in linea and 'en:argentina' not in linea and not re.match(r'0{0,2}(784|779)', linea):
+            if not _interesa(linea) and not (_PRE_VEC if VECINOS else re.compile(r'0{0,2}(784|779)')).match(linea):
                 continue
             c = linea.rstrip('\n').split('\t')
             if len(c) < len(cab):
@@ -380,7 +398,8 @@ def extraer(dir_in, salida, reusar=None, reusar_fuentes=()):
         'total': str(len(filas)), 'paraguay': str(py), 'argentina': str(ar),
         'por_fuente': json.dumps(cont), 'version_esquema': '2',
         'por_rubro': json.dumps({r: sum(1 for v in filas.values() if v[6] == r) for r in RUBROS}),
-        'filtro': 'sin filtro por categoria; solo PY/AR, GTIN valido, con nombre (o denominacion generica)',
+        'filtro': 'sin filtro por categoria; solo PY/AR' + (' + vecinos BR/UY/CL/BO (bit 4)' if VECINOS else '') + ', GTIN valido, con nombre (o denominacion generica)',
+        'vecinos': str(sum(1 for v in filas.values() if v[4] & 4)),
     }
     if reuso_fecha:
         meta['reusado'] = json.dumps({'fuentes': list(reusar_fuentes), 'fecha_extracto_anterior': reuso_fecha})
@@ -403,7 +422,9 @@ if __name__ == '__main__':
     ap.add_argument('--reusar', help='extracto anterior (.sqlite o .sqlite.gz) del que se toman las filas de --reusar-fuentes')
     ap.add_argument('--reusar-fuentes', default='off,opff')
     ap.add_argument('--salida', default='mobile/assets/off/off_py_ar.sqlite.gz')
+    ap.add_argument('--vecinos', action='store_true', help='sumar Brasil, Uruguay, Chile y Bolivia (bit 4 de paises)')
     a = ap.parse_args()
+    VECINOS = a.vecinos
     if a.descargar:
         descargar(a.descargar)
     if a.descargar_jsonl:

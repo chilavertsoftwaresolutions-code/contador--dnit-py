@@ -19,6 +19,16 @@ catálogo. El precio nunca sale de esta base: lo carga el comercio.
   (`tools/off_extract.py`), en el repositorio público de la app (carpeta `datos/`).
 - Las imágenes de Open Food Facts (otra licencia, CC BY-SA) **no** se incluyen.
 
+## Extracto incluido en 3.0.0-dev.25.7
+
+| Dato | Valor |
+|---|---|
+| Fecha del extracto | 2026-12-29 |
+| Fuentes | Las mismas de 3.0.0-dev.25.5.3 (filas OFF/OPFF reutilizadas del extracto del 2026-12-28) + export CSV oficial `en.openfoodfacts.org.products.csv.gz` y dumps JSONL oficiales de Open Beauty Facts y Open Products Facts bajados el 2026-12-29 |
+| Filtro | Igual que antes (sin filtro por categoría; solo GTIN válido y con nombre) pero ahora también entran los productos etiquetados en **Brasil, Uruguay, Chile y Bolivia** (bit 4 en `paises`), muy vendidos en comercios de frontera |
+| Totales | 90.001 productos: Paraguay 2.547 · Argentina 24.136 · vecinos 63.980. Por fuente: OFF 87.883 · OBF 1.162 · OPF 930 · OPFF 26 |
+| Tamaño | SQLite 5.783.552 B · gz 2.100.966 B · esquema versión 2 (sin cambios) |
+
 ## Extracto incluido en 3.0.0-dev.25.5.3
 
 | Dato | Valor |

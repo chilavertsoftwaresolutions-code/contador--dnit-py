@@ -8,7 +8,15 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.6 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.7 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.7
+
+- **Reparto (pedidos a domicilio), sin servidor**: cargá el pedido (cliente, teléfono, dirección, monto) y seguilo de pendiente a en camino y entregado. El repartidor comparte su ubicación con el GPS del teléfono **solo cuando él toca el botón** y con su permiso (nada en segundo plano). El cliente recibe por WhatsApp un link de OpenStreetMap a esa ubicación. Para seguimiento en vivo se puede usar la ubicación en tiempo real de WhatsApp.
+- **Más productos**: la base local suma productos de Brasil, Uruguay, Chile y Bolivia (90.001 en total). Fuente: Open Food Facts y proyectos hermanos, licencia [ODbL](datos/OFF_DATA.md).
+- **Compartir mis productos (CSV)**: con tu consentimiento, armás un archivo con código de barras, nombre, marca y presentación de tus productos (nunca precios, costos, stock ni clientes) y lo mandás vos por WhatsApp o correo.
+- **Multi-caja por Google Drive**: preparado pero apagado hasta configurar la cuenta de Google del comercio.
+- Permiso nuevo: **ubicación** (solo en primer plano, para Reparto).
 
 ## Novedades de 3.0.0-dev.25.6
 

@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.6",
-  "versionCode": 40,
+  "version": "3.0.0-dev.25.7",
+  "versionCode": 41,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Caja: billetes de Argentina hasta $ 20.000 y sin tope de 100.000 (ej.: ticket $ 105.000 pagado con $ 110.000 da vuelto $ 5.000); retiros, ingresos y cierre en la moneda del país; al cambiar de país solo se ven los productos y las ventas de ese país. Paraguay: vuelto en la moneda que elijas (Gs., $, R$ o US$) y arqueo por moneda. Argentina: 74.930 productos del SEPA con precio de referencia editable al dar de alta.",
-  "sha256": "ea41218ac9f96500649a4f21a4f642270da5855abca18de50de5074ea49cb5b7"
+  "notas": "Reparto: pedidos a domicilio con estados, el repartidor comparte su ubicación (solo cuando él toca, con permiso) y el cliente recibe por WhatsApp un link de OpenStreetMap. Base de productos con Brasil, Uruguay, Chile y Bolivia (90.001 productos). Compartir tus productos en CSV (solo código, nombre, marca y presentación; nunca precios). Multi-caja por Google Drive: preparado, se activa más adelante.",
+  "sha256": "7f119441c768c52431cb84d59044e57bee6b12b12a8ced302d1d1b1a8ff3957a"
 }
