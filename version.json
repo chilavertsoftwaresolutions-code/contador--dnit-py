@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.15",
-  "versionCode": 49,
+  "version": "3.0.0-dev.25.16",
+  "versionCode": 50,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Multi-caja: el celular ahora lee el QR de vinculación a la primera (QR más grande, brillo al máximo) y también se puede vincular con un código corto o pegando el texto compartido por WhatsApp (es privado). Mensaje claro si la cuenta de Google todavía no está autorizada. Cajón de dinero: elegí pin 2 o pin 5 y botón «Detectar cajón» (cada apertura queda registrada); en Sunmi de mostrador usa el cajón de la impresora interna. «Datos por rubro» avisa qué cajas cerrar antes de separar. Lavandería: la lista se actualiza entre un aviso masivo y otro. Más pruebas automáticas en toda la app.",
-  "sha256": "c569cb5260db4c38efa220d9bb4324c6a76c350b35d61230ba99dbe42b6b2899"
+  "notas": "Modo góndola: el código leído encuentra el mismo producto y precio que la caja (también los de la base de referencia, los de otro rubro y los UPC con 0 adelante). Flujo continuo: leer, confirmar precio, sale la etiqueta y queda listo para el siguiente sin tocar la pantalla. Opción para imprimir sin confirmar si el precio no cambió y cola de etiquetas si no hay impresora.",
+  "sha256": "5c54d16d3db999e59324f32c93ac436b301d8cf22971487234368498fb90ef02"
 }
