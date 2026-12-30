@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.13",
-  "versionCode": 47,
+  "version": "3.0.0-dev.25.14",
+  "versionCode": 48,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Nuevo rubro Lavandería: lista de precios por kilo, prenda y extras (editable, Gs o $), orden de servicio L-000001 con seña y saldo, estados Recibido / Lavando / Listo / Entregado, atrasadas y sin retirar, avisos por tu WhatsApp con mensajes editables, comprobante con copia para el cliente y el local con QR, etiqueta por bolsa y reporte. Además: «Agregar a contactos del celular» junto al teléfono del cliente (sin permisos) y WhatsApp que abre aunque el número no esté agendado (también +54).",
-  "sha256": "4e1634e3bdaa0fdac8c8708bbfb5897af36e02b85ac15a9aff2220c0146a5904"
+  "notas": "Datos separados por rubro (caja, ajustes y numeración propia de cada rubro) con copia de seguridad automática y botón para volver atrás; resumen del dueño con todos los rubros; permisos de empleado por rubro; exportar e importar clientes y precios en CSV (Excel). Lavandería: «Lista para retirar» de un toque y aviso masivo por WhatsApp. Botón «Escanear QR» en todas las pantallas de los rubros. Ticket nuevo «Comprobante interno de venta» (térmico y PDF) con la leyenda «no válido como factura». Nombre del negocio por rubro. Correcciones: fiado que se mezclaba entre rubros, numeración de tickets, QR de más de 6 cifras y licencia de Lavandería.",
+  "sha256": "0e9ec0532903c838b83b8ccedee9887b504a9dcf9156a44f8127ede727072326"
 }

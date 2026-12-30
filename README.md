@@ -8,7 +8,17 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.13 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.14 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.14
+
+- **Datos por rubro**: cada rubro puede tener su propia caja (apertura, retiros, arqueo y cierre), sus ajustes y su numeración (T-LA-000001…). Antes de separar se guarda una copia de seguridad automática y se puede volver atrás sin perder nada.
+- **Resumen del dueño** con las ventas de todos los rubros juntos (solo lectura) y **permisos de empleado por rubro**.
+- **Exportar / importar** clientes y precios de cada rubro en CSV (Excel).
+- **Lavandería**: «Lista para retirar» de un toque (cambia el estado y abre el WhatsApp del cliente), aviso masivo y recordatorio sugerido.
+- **Escanear QR** desde la barra de cualquier pantalla de un rubro: abre el ticket, recibo, orden o cupón.
+- **Ticket nuevo** «Comprobante interno de venta» (térmico y PDF): número interno, fecha, cajero, columnas, total destacado y la leyenda «no válido como factura». Nombre del negocio por rubro.
+- **Correcciones**: fiado que se mezclaba entre rubros, numeración de tickets repetible, QR de más de 6 cifras, licencia Comercio de Lavandería y fechas de uso del recibo en contratos mensuales.
 
 ## Novedades de 3.0.0-dev.25.13
 
