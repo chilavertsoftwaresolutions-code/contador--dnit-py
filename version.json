@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.14",
-  "versionCode": 48,
+  "version": "3.0.0-dev.25.15",
+  "versionCode": 49,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Datos separados por rubro (caja, ajustes y numeración propia de cada rubro) con copia de seguridad automática y botón para volver atrás; resumen del dueño con todos los rubros; permisos de empleado por rubro; exportar e importar clientes y precios en CSV (Excel). Lavandería: «Lista para retirar» de un toque y aviso masivo por WhatsApp. Botón «Escanear QR» en todas las pantallas de los rubros. Ticket nuevo «Comprobante interno de venta» (térmico y PDF) con la leyenda «no válido como factura». Nombre del negocio por rubro. Correcciones: fiado que se mezclaba entre rubros, numeración de tickets, QR de más de 6 cifras y licencia de Lavandería.",
-  "sha256": "0e9ec0532903c838b83b8ccedee9887b504a9dcf9156a44f8127ede727072326"
+  "notas": "Multi-caja: el celular ahora lee el QR de vinculación a la primera (QR más grande, brillo al máximo) y también se puede vincular con un código corto o pegando el texto compartido por WhatsApp (es privado). Mensaje claro si la cuenta de Google todavía no está autorizada. Cajón de dinero: elegí pin 2 o pin 5 y botón «Detectar cajón» (cada apertura queda registrada); en Sunmi de mostrador usa el cajón de la impresora interna. «Datos por rubro» avisa qué cajas cerrar antes de separar. Lavandería: la lista se actualiza entre un aviso masivo y otro. Más pruebas automáticas en toda la app.",
+  "sha256": "c569cb5260db4c38efa220d9bb4324c6a76c350b35d61230ba99dbe42b6b2899"
 }

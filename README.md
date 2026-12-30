@@ -8,7 +8,15 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.14 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.15 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.15
+
+- **Cajón de dinero**: ajuste para elegir el pin del conector (pin 2 o pin 5) y botón **«Detectar cajón»**, que consulta el estado de la impresora y prueba el pin 2 y después el 5. Si la impresora no devuelve su estado, se elige a mano con «Probar pin 2 / pin 5». Toda apertura sin venta (detectar, probar, abrir) queda registrada en Seguridad de la caja. En Sunmi de mostrador se usa el cajón de la impresora interna; en las de mano (sin conector) no aparece.
+- **Multi-caja**: el lector de la app ahora acepta el QR de vinculación a la primera (marco cuadrado «Escanear QR»); el QR del dueño es más grande y sube el brillo de la pantalla. Alternativa sin cámara: **código corto** para escribir y botón **«Compartir código por WhatsApp»** (es PRIVADO: da acceso a los datos del negocio); también se acepta pegando el texto completo. Si la cuenta de Google todavía no está autorizada, la app lo dice claro.
+- **Datos por rubro**: si hay cajas abiertas, «Separar» (y «Volver a datos juntos») avisa cuáles cerrar **antes** de pedir la confirmación.
+- **Lavandería**: en el aviso masivo la lista de órdenes se actualiza entre un aviso y otro.
+- Más pruebas automáticas (informe de cobertura en COBERTURA_DEV25_15.md del código).
 
 ## Novedades de 3.0.0-dev.25.14
 
