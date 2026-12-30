@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.12",
-  "versionCode": 46,
+  "version": "3.0.0-dev.25.13",
+  "versionCode": 47,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Argentina: en empresas, datos del local, recibos y documentos impresos ahora dice CUIT (XX-XXXXXXXX-X, con dígito verificador) en vez de RUC; Paraguay sigue igual. Etiquetas de góndola: más papel antes del corte (≈ 10 mm desde el número del código de barras) y un poco más en los tickets. Sunmi: ahora imprime tildes y ñ (Seña, Aclaración, Recibí). Contrato de alquiler: al imprimir elegís «58 mm» (el A4 achicado al rollo, en negro puro en Sunmi) o «A4»; recuerda la última elección.",
-  "sha256": "68b8b8dbd2130be4e30e77a4cc074ff2ba0ce2ba7b4b528e88733e7bb6e72518"
+  "notas": "Nuevo rubro Lavandería: lista de precios por kilo, prenda y extras (editable, Gs o $), orden de servicio L-000001 con seña y saldo, estados Recibido / Lavando / Listo / Entregado, atrasadas y sin retirar, avisos por tu WhatsApp con mensajes editables, comprobante con copia para el cliente y el local con QR, etiqueta por bolsa y reporte. Además: «Agregar a contactos del celular» junto al teléfono del cliente (sin permisos) y WhatsApp que abre aunque el número no esté agendado (también +54).",
+  "sha256": "4e1634e3bdaa0fdac8c8708bbfb5897af36e02b85ac15a9aff2220c0146a5904"
 }

@@ -8,7 +8,16 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.12 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.13 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.13
+
+- **Rubro Lavandería**: lista de precios por kilo, por prenda y servicios extra (editable, en Gs o $), orden de servicio L-000001 con cliente, celular con prefijo, kilos/prendas, observaciones (manchas, roturas, faltantes), fecha prometida, express, bolsas, seña y saldo.
+- **Estados** Recibido → Lavando → Listo para retirar → Entregado (o Cancelado), filtros, búsqueda por número/cliente/teléfono y por el QR del comprobante; alertas de atrasadas y de listas sin retirar.
+- **Cobro** de seña y saldo con la caja (recibo R-000001), entra al cierre como los demás rubros; **reporte** de órdenes, kilos, facturado y pendiente.
+- **WhatsApp** desde tu WhatsApp (sin servidor): recibido, listo, entregado, recordatorio y lista de precios, con mensajes editables.
+- **Impresión**: comprobante 58/80 mm con copia del cliente y del local (o talón) con QR, y etiqueta por bolsa; en Sunmi en negro puro.
+- **Agregar a contactos del celular** junto al teléfono del cliente (abre «Nuevo contacto» rellenado, sin permisos) y WhatsApp que abre aunque el número no esté agendado (también Argentina +54).
 
 ## Novedades de 3.0.0-dev.25.12
 
