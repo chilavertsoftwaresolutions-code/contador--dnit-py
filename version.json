@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.11",
-  "versionCode": 45,
+  "version": "3.0.0-dev.25.12",
+  "versionCode": 46,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Sunmi (V2s y similares): el ticket ya no sale en blanco. La impresora interna no imprimía el texto que manda la app (solo el QR); ahora en Sunmi todo el texto (tickets, recibos, cierre, etiquetas y la prueba) sale dibujado como imagen en negro puro. La «Prueba de impresión» en Sunmi agrega un diagnóstico. Si el Bluetooth está apagado avisa «Prendé el Bluetooth para la impresora interna» y reintenta una vez si falla la conexión. Etiqueta de góndola más rectangular (58 × 37 mm, como la del súper). Nuevo «Modo góndola»: escanear, cambiar el precio e imprimir la etiqueta en un toque. En celulares y tablets lo demás sigue igual.",
-  "sha256": "5d2df5293591653e3f40272dd066eb363703c467c28799fcde431224423723ca"
+  "notas": "Argentina: en empresas, datos del local, recibos y documentos impresos ahora dice CUIT (XX-XXXXXXXX-X, con dígito verificador) en vez de RUC; Paraguay sigue igual. Etiquetas de góndola: más papel antes del corte (≈ 10 mm desde el número del código de barras) y un poco más en los tickets. Sunmi: ahora imprime tildes y ñ (Seña, Aclaración, Recibí). Contrato de alquiler: al imprimir elegís «58 mm» (el A4 achicado al rollo, en negro puro en Sunmi) o «A4»; recuerda la última elección.",
+  "sha256": "68b8b8dbd2130be4e30e77a4cc074ff2ba0ce2ba7b4b528e88733e7bb6e72518"
 }

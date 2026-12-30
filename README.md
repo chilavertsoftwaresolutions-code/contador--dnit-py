@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.11 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.12 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.12
+
+- **Argentina: CUIT en lugar de RUC**. Empresas, datos del local, compras, recibos, documentos y contratos impresos usan CUIT (formato XX-XXXXXXXX-X, con control del dígito verificador) y DNI para personas. En Paraguay todo sigue con RUC y CI.
+- **Etiquetas de góndola con margen para cortar**: unos 6 mm más de papel antes del corte (≈ 10 mm desde el número del código de barras), también entre etiquetas. Tickets y recibos, 3 mm más. Probado para rollo de 58 mm.
+- **Sunmi con tildes y ñ**: «Seña», «Aclaración», «Recibí de» salen con sus letras.
+- **Contrato de alquiler: 58 mm o A4**. «58 mm» imprime el mismo contrato achicado al rollo (en Sunmi, en negro puro); «A4» deja la hoja normal. Se recuerda la última elección.
 
 ## Novedades de 3.0.0-dev.25.11
 
