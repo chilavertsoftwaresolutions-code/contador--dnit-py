@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.17 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.18 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.18
+
+- **Multi-caja sin Servicios de Google Play** (por ejemplo POS Sunmi V2s): la caja puede entrar a Google por el **navegador** del aparato (OAuth con PKCE, sin datos secretos en la app). La cuenta y el acceso quedan guardados cifrados en el aparato y se renuevan solos.
+- **Forma de entrar con respaldo automático**: en **Automática**, si el aparato tiene Google Play entra por Google directo como siempre; si no lo tiene, si da error o no responde, pasa sola al navegador. Se recuerda en cada aparato la forma que funcionó.
+- Nuevo selector en Multi-caja: **«Forma de entrar: Automática / Google directo / Navegador»**.
+- La revisión de la cuenta del negocio y «Cambiar cuenta de Google» funcionan igual por el navegador. La sincronización automática nunca abre el navegador ni muestra carteles.
 
 ## Novedades de 3.0.0-dev.25.17
 

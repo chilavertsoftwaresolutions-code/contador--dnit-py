@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.17",
-  "versionCode": 51,
+  "version": "3.0.0-dev.25.18",
+  "versionCode": 52,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Multi-caja: la caja revisa que entró con la cuenta de Google del negocio (si es otra, avisa y deja cambiarla) y «Actualizar datos» siempre muestra el resultado. Los precios cambiados se envían solos a las demás cajas (cada 2 minutos con la app abierta) y hay un botón «Enviar precios a todas las cajas». La actualización automática solo se ve como un ícono chico en la caja.",
-  "sha256": "58a20859cd63f2decc4d770c42cc18c92155975c0d4ed7560fb34ba34d1643ca"
+  "notas": "Multi-caja en aparatos sin Servicios de Google Play (como la Sunmi V2s): si Google directo no está o no responde, la caja entra a Google por el navegador y sigue sincronizando sola. En Multi-caja se puede elegir la forma de entrar (Automática, Google directo o Navegador) y se recuerda la que funcionó.",
+  "sha256": "97d374e1cd3c5370673d16d1f640a1dd67ca0713f5e99943265bf6335a144707"
 }
