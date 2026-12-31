@@ -8,7 +8,14 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.16 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.17 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.17
+
+- **Multi-caja, cuenta correcta**: antes de sincronizar, cada caja compara la cuenta de Google con la que entró con la del negocio. Si es otra, no sincroniza y muestra «Este aparato entró con X; el negocio usa Y» con el botón **«Cambiar cuenta de Google»**. La pantalla muestra siempre la cuenta del negocio y la de este aparato.
+- **«Actualizar datos»** siempre muestra un resultado claro (también «Sin novedades») y los errores en palabras simples (sin internet, sin Servicios de Google Play).
+- **Precios en todas las cajas**: al guardar un precio se envía enseguida; las demás cajas vinculadas lo toman solas cada 2 minutos con la app abierta. Botón **«Enviar precios a todas las cajas»** y opción para apagar la actualización automática. Los precios que llegan cambiados se suman a la cola de etiquetas de góndola.
+- La actualización automática **no muestra carteles**: solo un ícono chico en la barra de la caja (gira al actualizar, punto rojo si hay un problema, número con los precios nuevos). Tocándolo se abre Multi-caja.
 
 ## Novedades de 3.0.0-dev.25.16
 

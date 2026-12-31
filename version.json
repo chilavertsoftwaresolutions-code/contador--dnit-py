@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.16",
-  "versionCode": 50,
+  "version": "3.0.0-dev.25.17",
+  "versionCode": 51,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Modo góndola: el código leído encuentra el mismo producto y precio que la caja (también los de la base de referencia, los de otro rubro y los UPC con 0 adelante). Flujo continuo: leer, confirmar precio, sale la etiqueta y queda listo para el siguiente sin tocar la pantalla. Opción para imprimir sin confirmar si el precio no cambió y cola de etiquetas si no hay impresora.",
-  "sha256": "5c54d16d3db999e59324f32c93ac436b301d8cf22971487234368498fb90ef02"
+  "notas": "Multi-caja: la caja revisa que entró con la cuenta de Google del negocio (si es otra, avisa y deja cambiarla) y «Actualizar datos» siempre muestra el resultado. Los precios cambiados se envían solos a las demás cajas (cada 2 minutos con la app abierta) y hay un botón «Enviar precios a todas las cajas». La actualización automática solo se ve como un ícono chico en la caja.",
+  "sha256": "58a20859cd63f2decc4d770c42cc18c92155975c0d4ed7560fb34ba34d1643ca"
 }
