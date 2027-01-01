@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0-dev.25.18",
-  "versionCode": 52,
+  "version": "3.0.0-dev.25.19",
+  "versionCode": 53,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/raw/main/contador_dnit_py.apk",
-  "notas": "Multi-caja en aparatos sin Servicios de Google Play (como la Sunmi V2s): si Google directo no está o no responde, la caja entra a Google por el navegador y sigue sincronizando sola. En Multi-caja se puede elegir la forma de entrar (Automática, Google directo o Navegador) y se recuerda la que funcionó.",
-  "sha256": "97d374e1cd3c5370673d16d1f640a1dd67ca0713f5e99943265bf6335a144707"
+  "notas": "Cobranzas: al importar desde CobraStats se cargan también el logo de la empresa y el sello del cobrador, y el pagaré y el recibo salen con ese logo y sello. Nuevo «Límite de interés» en Config (como en CobraStats): con el interruptor prendido no se puede guardar un préstamo nuevo con una tasa mayor a la máxima.",
+  "sha256": "f32c26bc4531e9b36a0c52039f7b9ae7f943fef494d488a5f1ab5e384664fd49"
 }

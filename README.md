@@ -8,7 +8,13 @@ App Android para contribuyentes y estudios contables de Paraguay: lee KuDE y QR 
 
 También disponible en [Releases](https://github.com/chilavertsoftwaresolutions-code/contador--dnit-py/releases).
 
-Versión actual: 3.0.0-dev.25.18 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+Versión actual: 3.0.0-dev.25.19 (versión de desarrollo) · Requiere Android 7.0 o superior · arm64.
+
+## Novedades de 3.0.0-dev.25.19
+
+- **Logo y sello desde CobraStats**: «Importar desde CobraStats» ahora también carga el **logo de la empresa** y el **sello del cobrador** que vienen en el paquete, en los mismos lugares que la carga manual (Config › Empresa y recibos › Logo / Firma y sello). El **pagaré** lleva el logo en el encabezado y el **recibo** el logo arriba y el sello en «Firma y sello» del que recibe. Si ya había un logo o sello cargado, no se reemplaza.
+- **Límite de interés** (Config › Mora y cobranza), como en CobraStats: interruptor «Aplicar límite de interés», promedio BCP anual, tasa máxima mensual y anual. Prendido: no se puede guardar un **préstamo nuevo** con una tasa mayor a la máxima (con un mensaje claro). Apagado: solo se avisa. Los préstamos existentes no cambian. El importador toma estos campos de CobraStats si vienen con valor.
+- Sin permisos nuevos. Sin cambios en etiquetas ni en la impresión de tickets.
 
 ## Novedades de 3.0.0-dev.25.18
 
